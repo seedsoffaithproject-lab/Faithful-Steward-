@@ -1,0 +1,147 @@
+{
+  "roles": [
+    {
+      "id": "real_estate",
+      "label": "Ontario Real Estate Agent",
+      "shortLabel": "Real Estate",
+      "defaultSplitPct": 80,
+      "defaultHstRegistered": true,
+      "defaultTaxSetAsidePct": 28,
+      "defaultFixedMonthlyOverhead": 650,
+      "defaultCompMode": "percent",
+      "defaultDealValue": 785000,
+      "defaultCommissionRatePct": 2.5,
+      "defaultFlatFee": 0,
+      "defaultTransactionFee": 250,
+      "dealExpenseChips": [
+        "Staging & Decor",
+        "Photography & Drone",
+        "Signs & Lockbox",
+        "Client Closing Gift",
+        "Social Ad Boost"
+      ],
+      "defaultOverheadItems": [
+        { "id": "re-1", "name": "Brokerage Desk & Tech Fee", "monthlyAmount": 275, "taxDeductible": true },
+        { "id": "re-2", "name": "TRREB / OREA / CREA Board Dues", "monthlyAmount": 195, "taxDeductible": true },
+        { "id": "re-3", "name": "RECO & E&O Insurance", "monthlyAmount": 85, "taxDeductible": true },
+        { "id": "re-4", "name": "CRM & Listing Marketing Tools", "monthlyAmount": 95, "taxDeductible": true }
+      ]
+    },
+    {
+      "id": "tax_preparer",
+      "label": "Independent Tax Preparer",
+      "shortLabel": "Tax Preparer",
+      "defaultSplitPct": 100,
+      "defaultHstRegistered": false,
+      "defaultTaxSetAsidePct": 25,
+      "defaultFixedMonthlyOverhead": 180,
+      "defaultCompMode": "flat",
+      "defaultDealValue": 0,
+      "defaultCommissionRatePct": 0,
+      "defaultFlatFee": 425,
+      "defaultTransactionFee": 0,
+      "dealExpenseChips": [
+        "Software Per-Return Fee",
+        "Paper & Toner",
+        "Secure Portal / Postage",
+        "Local Flyer / Ad"
+      ],
+      "defaultOverheadItems": [
+        { "id": "tp-1", "name": "Pro Tax Suite & EFILE Software", "monthlyAmount": 85, "taxDeductible": true },
+        { "id": "tp-2", "name": "Encrypted Client Portal & Cloud", "monthlyAmount": 45, "taxDeductible": true },
+        { "id": "tp-3", "name": "Professional Liability Insurance", "monthlyAmount": 50, "taxDeductible": true }
+      ]
+    },
+    {
+      "id": "financial_advisor",
+      "label": "Financial / Insurance Advisor",
+      "shortLabel": "Financial Advisor",
+      "defaultSplitPct": 75,
+      "defaultHstRegistered": false,
+      "defaultTaxSetAsidePct": 28,
+      "defaultFixedMonthlyOverhead": 450,
+      "defaultCompMode": "percent",
+      "defaultDealValue": 12000,
+      "defaultCommissionRatePct": 50,
+      "defaultFlatFee": 0,
+      "defaultTransactionFee": 75,
+      "dealExpenseChips": [
+        "Client Coffee / Meal (50% rule)",
+        "Illustration / Software Fee",
+        "Seminar / Marketing",
+        "Compliance Admin Fee"
+      ],
+      "defaultOverheadItems": [
+        { "id": "fa-1", "name": "MGA / Dealer Compliance & Tech", "monthlyAmount": 195, "taxDeductible": true },
+        { "id": "fa-2", "name": "FSRA / Licensing & E&O Insurance", "monthlyAmount": 140, "taxDeductible": true },
+        { "id": "fa-3", "name": "Financial Planning & CRM Suite", "monthlyAmount": 115, "taxDeductible": true }
+      ]
+    },
+    {
+      "id": "custom_role",
+      "label": "Custom Role / Other Commission Pro",
+      "shortLabel": "Custom Role",
+      "defaultSplitPct": 85,
+      "defaultHstRegistered": true,
+      "defaultTaxSetAsidePct": 26,
+      "defaultFixedMonthlyOverhead": 350,
+      "defaultCompMode": "hybrid",
+      "defaultDealValue": 50000,
+      "defaultCommissionRatePct": 5,
+      "defaultFlatFee": 500,
+      "defaultTransactionFee": 0,
+      "dealExpenseChips": [
+        "Client Appreciation Gift",
+        "Travel & Parking",
+        "Proposal & Printing",
+        "Targeted Ad Spend"
+      ],
+      "defaultOverheadItems": [
+        { "id": "cr-1", "name": "Workspace & Phone / Internet Share", "monthlyAmount": 200, "taxDeductible": true },
+        { "id": "cr-2", "name": "Software & Subscriptions", "monthlyAmount": 150, "taxDeductible": true }
+      ]
+    }
+  ],
+  "defaultExpenseCategories": [
+    {
+      "id": "cat-adv",
+      "name": "Advertising & promotion",
+      "defaultDeductiblePct": 100,
+      "t2125Line": "Line 8521",
+      "note": "Signage, digital ads, staging ads, flyers",
+      "isCustom": false
+    },
+    {
+      "id": "cat-meals",
+      "name": "Meals & entertainment",
+      "defaultDeductiblePct": 50,
+      "t2125Line": "Line 8523",
+      "note": "CRA 50% deductible limit applied automatically",
+      "isCustom": false
+    },
+    {
+      "id": "cat-dues",
+      "name": "Licensing, dues & insurance",
+      "defaultDeductiblePct": 100,
+      "t2125Line": "Line 8760 / 8690",
+      "note": "RECO, FSRA, board dues, E&O liability",
+      "isCustom": false
+    },
+    {
+      "id": "cat-office",
+      "name": "Office & software",
+      "defaultDeductiblePct": 100,
+      "t2125Line": "Line 8810 / 8811",
+      "note": "CRM, tax prep software, stationery, postage",
+      "isCustom": false
+    },
+    {
+      "id": "cat-vehicle",
+      "name": "Motor vehicle expenses",
+      "defaultDeductiblePct": 100,
+      "t2125Line": "Line 9281",
+      "note": "Fuel, maintenance, insurance (prorate by YTD business-use %)",
+      "isCustom": false
+    }
+  ]
+}

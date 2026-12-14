@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#141414" />
+  <rect x="28" y="28" width="456" height="456" rx="84" fill="none" stroke="#C59B27" stroke-width="6" stroke-opacity="0.45" />
+  <!-- Architectural Steward Shield & Balance -->
+  <path d="M256 88 L392 142 V252 C392 336 332 396 256 426 C180 396 120 336 120 252 V142 Z" fill="none" stroke="#C59B27" stroke-width="18" stroke-linejoin="round" />
+  <path d="M256 126 V378" stroke="#C59B27" stroke-width="14" stroke-linecap="round" />
+  <path d="M172 204 H340" stroke="#FBF5E4" stroke-width="14" stroke-linecap="round" />
+  <path d="M172 204 L144 268 H200 Z" fill="#C59B27" />
+  <path d="M340 204 L312 268 H368 Z" fill="#C59B27" />
+  <circle cx="256" cy="170" r="14" fill="#FBF5E4" />
+  <path d="M214 352 H298" stroke="#FBF5E4" stroke-width="12" stroke-linecap="round" />
+</svg>
